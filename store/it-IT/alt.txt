@@ -1,0 +1,12 @@
+icon: Un libro aperto: le pagine che girano sono le onde di una voce
+featureGraphic: Una pagina che si volta, con scritto «Apri un libro, lo leggo io» e la parola «leggo» in luce
+1: La pagina di Pinocchio ristampata dall'app: la parola che si sente è in luce, e un segnalibro rosso scende con la voce
+2: Il libro inquadrato in una finestra, con scritto «Volta pagina» e un tasto per rileggere
+3: Le stesse parole in grande, con in luce quella che si sente
+4: Le impostazioni: la voce, la velocità, il tono, la lingua dei libri, il testo grande
+5: La pagina con i colori scuri, per la sera
+6: Un foglio che spiega la privacy: quello che l'app vede resta sul telefono
+tablet 1: La pagina ristampata su un tablet, con la parola che si sente in luce
+tablet 2: Il libro inquadrato su un tablet, con accanto scritto «Volta pagina»
+tablet 3: Le parole in grande su un tablet
+tablet 4: Le impostazioni accanto alla pagina

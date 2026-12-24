@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- La lingua di queste parole -->
+    <string name="ui_language">it</string>
+
+    <!-- Prima della fotocamera -->
+    <string name="welcome_title">Apri un libro</string>
+    <string name="welcome_what">Tieni il telefono sopra la pagina: Voltapagina la vede, la legge ad alta voce e aspetta che volti pagina.</string>
+    <string name="welcome_local">Le pagine non vengono salvate, e l’app non può usare internet.</string>
+    <string name="welcome_allow">Attiva la fotocamera</string>
+    <string name="welcome_denied">Senza la fotocamera Voltapagina non può vedere la pagina. Se la domanda di Android non compare più, si attiva nelle impostazioni dell’app, alla voce Autorizzazioni.</string>
+    <string name="welcome_settings">Apri le impostazioni</string>
+
+    <!-- Che cosa fare mentre cerca una pagina: poche parole, grandi un terzo dello schermo, e una riga che spiega -->
+    <string name="hint_aim">Inquadra una pagina</string>
+    <string name="hint_aim_note">Nella finestra deve starci tutta.</string>
+    <string name="hint_hold">Tieni fermo</string>
+    <string name="hint_hold_note">Le lettere si vedono mosse.</string>
+    <string name="hint_farther">Più lontano</string>
+    <string name="hint_farther_note">Un pezzo di pagina resta fuori.</string>
+    <string name="hint_closer">Più vicino</string>
+    <string name="hint_closer_note">Le lettere sono troppo piccole.</string>
+    <string name="hint_light">Più luce</string>
+    <string name="hint_light_note">È troppo buio per leggere.</string>
+    <string name="hint_turn">Volta pagina</string>
+    <string name="hint_turn_note">Questa è già letta.</string>
+    <string name="catching">Ferma così</string>
+    <string name="catching_note">Prendo la pagina.</string>
+    <string name="asleep">Pausa</string>
+    <string name="asleep_note">La fotocamera si è spenta da sola.</string>
+    <string name="wake">Riprendi</string>
+    <string name="no_camera">Non vedo</string>
+    <string name="no_camera_note">La fotocamera non risponde. Forse la sta usando un’altra app.</string>
+    <string name="lamp_on">Accendi la luce</string>
+    <string name="lamp_off">Spegni la luce</string>
+
+    <!-- Le stesse cose, dette dalla voce -->
+    <string name="say_aim">Inquadra una pagina.</string>
+    <string name="say_hold">Tieni fermo il telefono.</string>
+    <string name="say_farther">Allontana un po’ il telefono.</string>
+    <string name="say_closer">Avvicina un po’ il telefono.</string>
+    <string name="say_light">C’è poca luce.</string>
+    <string name="say_turn">Volta pagina.</string>
+    <string name="say_no_camera">La fotocamera non risponde.</string>
+
+    <!-- Mentre legge -->
+    <string name="page_number">Pagina %1$d</string>
+    <string name="pause">Pausa</string>
+    <string name="play">Riprendi</string>
+    <string name="previous">Frase precedente</string>
+    <string name="next">Frase successiva</string>
+    <string name="new_page">Cerca un’altra pagina</string>
+    <string name="read_again">Rileggi</string>
+    <string name="show_page">Mostra la pagina</string>
+    <string name="settings">Impostazioni</string>
+    <string name="back">Indietro</string>
+
+    <!-- La voce -->
+    <string name="try_voice">Prova la voce</string>
+    <string name="voice_default">Predefinita</string>
+    <string name="voice_number">Voce %1$d</string>
+    <string name="voice_missing">Sul telefono non c’è una voce che legga in %1$s senza internet.</string>
+    <string name="voice_install">Installa una voce</string>
+    <string name="speed">Velocità</string>
+    <string name="pitch">Tono</string>
+    <string name="normal">Normale</string>
+
+    <!-- Le altre impostazioni -->
+    <string name="book_language">Lingua dei libri</string>
+    <string name="book_language_auto">La riconosce pagina per pagina</string>
+    <string name="book_language_only">Conosce solo queste lingue. Un libro in un’altra lo leggerebbe male.</string>
+    <string name="big_text">Testo grande</string>
+    <string name="big_text_note">Fa vedere le parole in grande invece della pagina</string>
+    <string name="notes">Note a piè di pagina</string>
+    <string name="notes_note">Legge anche quelle, alla fine della pagina</string>
+    <string name="hints">Consigli a voce</string>
+    <string name="hints_note">Quando non trova la pagina, la voce dice che cosa fare</string>
+    <string name="privacy">Privacy</string>
+    <string name="privacy_note">Niente internet, niente pubblicità, nessuna pagina salvata</string>
+    <string name="about">Com’è fatta</string>
+    <string name="about_note">Versione %1$s, codice sorgente e licenze</string>
+    <string name="source_code">Codice sorgente</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Quello che vede resta qui</string>
+    <string name="privacy_camera">La fotocamera serve a una cosa sola: vedere la pagina che vuoi ascoltare. Le immagini restano in memoria finché servono, e non vengono mai salvate.</string>
+    <string name="privacy_local">L’app non può usare internet, e le lettere le riconosce da sola. Per leggere ad alta voce passa il testo al motore vocale del telefono, che è un’altra app, e gli chiede solo voci che parlano senza rete.</string>
+    <string name="privacy_memory">Niente pubblicità, niente statistiche, niente account. L’unica cosa salvata sono le scelte che fai nelle impostazioni.</string>
+    <string name="privacy_policy">Informativa sulla privacy</string>
+</resources>

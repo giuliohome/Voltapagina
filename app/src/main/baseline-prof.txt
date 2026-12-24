@@ -1,0 +1,3 @@
+# Android traduce queste parti già quando installa l'app: sono i calcoli sulle foto, e la prima pagina non deve aspettare di più.
+HSPLcom/giuliohome/voltapagina/eye/**->**(**)**
+HSPLcom/giuliohome/voltapagina/page/**->**(**)**

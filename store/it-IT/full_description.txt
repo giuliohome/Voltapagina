@@ -1,0 +1,25 @@
+Voltapagina legge ad alta voce un libro di carta. Lo apri, tieni il telefono sopra la pagina e ascolti. Quando la pagina finisce la volti, e la lettura continua da sola.
+
+Niente da scattare
+Non ci sono foto da fare, da ritagliare o da tenere in ordine. L'app si accorge che c'è una pagina e comincia. Verso la fine guarda se l'hai voltata: se lo fai in tempo, la voce non si ferma nemmeno.
+
+Legge come una persona
+• trova le righe anche se la pagina è storta, girata o curva vicino alla piega
+• salta i numeri di pagina, i titoli ripetuti in cima e le note
+• ricuce le parole spezzate a fine riga, anche fra una pagina e l'altra
+• riconosce da sola se il libro è in italiano, inglese, francese, tedesco, spagnolo o portoghese
+• se non vede bene dice che cosa fare, sullo schermo e a voce: più vicino, più luce, tieni fermo
+
+Per seguire con gli occhi
+Sullo schermo la pagina si ristampa pulita, e la parola che senti si illumina. Ne tocchi un'altra per ripartire da lì. Chi fatica con le lettere piccole può vedere le parole in grande. Con il tema scuro del telefono anche la pagina diventa scura.
+
+La voce come piace a te
+Scegli chi legge, quanto veloce e con che tono. Metti in pausa o torni indietro di una frase anche con i tasti delle cuffie.
+
+Quello che non fa
+Legge il testo stampato, non la scrittura a mano, le tabelle o le formule, e solo in quelle sei lingue. La voce è quella del telefono, e per ogni lingua ne serve una che parli senza internet: di solito c'è già, e se manca l'app ti porta dove si installa.
+
+La privacy
+La fotocamera serve solo a leggere la pagina. Le immagini e il testo restano in memoria finché servono e non vengono salvati. L'app non ha il permesso di usare internet. Il testo lo passa soltanto al motore vocale del telefono, e usa solo voci che parlano senza rete. Non c'è pubblicità, non ci sono statistiche e non serve un account.
+
+Voltapagina è un progetto personale e il codice è aperto: github.com/giuliohome/Voltapagina

@@ -1,0 +1,25 @@
+Voltapagina reads a printed book aloud. Open it, hold your phone over the page and listen. When the page ends you turn it, and the reading goes on by itself.
+
+Nothing to shoot
+There are no photos to take, crop or keep in order. The app notices that there is a page and begins. Towards the end it checks whether you have turned it: if you do it in time, the voice doesn't even pause.
+
+It reads like a person
+• it finds the lines even if the page is crooked, sideways or curved near the spine
+• it skips page numbers, running heads and footnotes
+• it puts back together the words broken at the end of a line, even across two pages
+• it can tell whether the book is in English, Italian, French, German, Spanish or Portuguese
+• if it cannot see well it tells you what to do, on the screen and out loud: closer, more light, hold still
+
+Follow with your eyes
+The page is reprinted clean on the screen, and the word you hear lights up. Tap another one to go on from there. If small print is hard on you, you can see the words in large letters. With your phone's dark theme, the page turns dark too.
+
+The voice you like
+Choose who reads, how fast and at what pitch. Pause or go back a sentence, even with the buttons on your headphones.
+
+What it doesn't do
+It reads printed text, not handwriting, tables or formulas, and only in those six languages. The voice is the one on your phone, and each language needs one that speaks without the internet: usually it is already there, and if it is missing the app takes you where you can install it.
+
+Privacy
+The camera is only used to read the page. Images and text stay in memory for as long as they are needed and are never saved. The app has no permission to use the internet. It hands the text only to your phone's speech engine, and it only uses voices that speak offline. There are no ads, no statistics and no account to create.
+
+Voltapagina is a personal project and its code is open: github.com/giuliohome/Voltapagina

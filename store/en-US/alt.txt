@@ -1,0 +1,12 @@
+icon: An open book: its turning pages are the waves of a voice
+featureGraphic: A turning page that says “Open a book, I’ll read it”, with the word “read” lit up
+1: A page of Alice in Wonderland reprinted by the app: the word you hear is lit up, and a red bookmark moves down with the voice
+2: The book in a window, with the words “Turn the page” and a button to read it again
+3: The same words in large letters, with the one you hear lit up
+4: The settings: the voice, its speed and pitch, the language of the books, large text
+5: The page in dark colors, for the evening
+6: A sheet about privacy: what the app sees stays on the phone
+tablet 1: The reprinted page on a tablet, with the word you hear lit up
+tablet 2: The book on a tablet, with the words “Turn the page” beside it
+tablet 3: The words in large letters on a tablet
+tablet 4: The settings next to the page

@@ -1,0 +1,4 @@
+# Dappertutto le fini riga di Unix: le prove le contano. I .bat vogliono quelle di Windows.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jar binary

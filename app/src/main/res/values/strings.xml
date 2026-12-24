@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Voltapagina</string>
+
+    <!-- The language these words are in -->
+    <string name="ui_language">en</string>
+
+    <!-- Before the camera -->
+    <string name="welcome_title">Open a book</string>
+    <string name="welcome_what">Hold your phone over the page. Voltapagina sees it, reads it aloud and waits for you to turn the page.</string>
+    <string name="welcome_local">It never saves the pages, and it cannot use the internet.</string>
+    <string name="welcome_allow">Turn on the camera</string>
+    <string name="welcome_denied">Without the camera Voltapagina cannot see the page. If Android no longer asks, turn it on in the app’s settings, under Permissions.</string>
+    <string name="welcome_settings">Open settings</string>
+
+    <!-- What to do while it looks for a page: a few words, as big as a third of the screen, and a line to explain -->
+    <string name="hint_aim">Point at a page</string>
+    <string name="hint_aim_note">All of it has to fit in the window.</string>
+    <string name="hint_hold">Hold still</string>
+    <string name="hint_hold_note">The letters look blurred.</string>
+    <string name="hint_farther">Move back</string>
+    <string name="hint_farther_note">Part of the page is left out.</string>
+    <string name="hint_closer">Move closer</string>
+    <string name="hint_closer_note">The letters are too small.</string>
+    <string name="hint_light">More light</string>
+    <string name="hint_light_note">It is too dark to read.</string>
+    <string name="hint_turn">Turn the page</string>
+    <string name="hint_turn_note">This one has been read.</string>
+    <string name="catching">Hold it there</string>
+    <string name="catching_note">Taking the page.</string>
+    <string name="asleep">Taking a break</string>
+    <string name="asleep_note">The camera turned itself off.</string>
+    <string name="wake">Go on</string>
+    <string name="no_camera">No camera</string>
+    <string name="no_camera_note">It is not answering. Maybe another app is using it.</string>
+    <string name="lamp_on">Turn on the light</string>
+    <string name="lamp_off">Turn off the light</string>
+
+    <!-- The same things, said by the voice -->
+    <string name="say_aim">Point the phone at a page.</string>
+    <string name="say_hold">Hold the phone still.</string>
+    <string name="say_farther">Move the phone back a little.</string>
+    <string name="say_closer">Move the phone a little closer.</string>
+    <string name="say_light">There is not enough light.</string>
+    <string name="say_turn">Turn the page.</string>
+    <string name="say_no_camera">The camera is not answering.</string>
+
+    <!-- While it reads -->
+    <string name="page_number">Page %1$d</string>
+    <string name="pause">Pause</string>
+    <string name="play">Go on</string>
+    <string name="previous">Previous sentence</string>
+    <string name="next">Next sentence</string>
+    <string name="new_page">Look for another page</string>
+    <string name="read_again">Read again</string>
+    <string name="show_page">Show the page</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+
+    <!-- The voice -->
+    <string name="try_voice">Try the voice</string>
+    <string name="voice_default">Default</string>
+    <string name="voice_number">Voice %1$d</string>
+    <string name="voice_missing">No voice on this phone speaks %1$s without internet.</string>
+    <string name="voice_install">Install a voice</string>
+    <string name="speed">Speed</string>
+    <string name="pitch">Pitch</string>
+    <string name="normal">Normal</string>
+    <string name="times" translatable="false">%1$s×</string>
+
+    <!-- The other settings -->
+    <string name="book_language">Language of the books</string>
+    <string name="book_language_auto">Recognized page by page</string>
+    <string name="book_language_only">It knows only these languages. It would read a book in any other one badly.</string>
+    <string name="big_text">Large text</string>
+    <string name="big_text_note">Show the words in large letters instead of the page</string>
+    <string name="notes">Footnotes</string>
+    <string name="notes_note">Read them too, at the end of the page</string>
+    <string name="hints">Spoken hints</string>
+    <string name="hints_note">When it cannot find a page, the voice says what to do</string>
+    <string name="privacy">Privacy</string>
+    <string name="privacy_note">No internet, no ads, no saved pages</string>
+    <string name="about">About the app</string>
+    <string name="about_note">Version %1$s, source code and licenses</string>
+    <string name="source_code">Source code</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">What it sees stays here</string>
+    <string name="privacy_camera">The camera has one job: seeing the page you want to hear. Its pictures stay in memory only as long as they are needed, and they are never saved.</string>
+    <string name="privacy_local">The app cannot use the internet, and it recognizes the letters by itself. To read aloud, it hands the text to your phone’s speech engine, which is another app, and only asks it for voices that work offline.</string>
+    <string name="privacy_memory">No ads, no statistics, no account. The only things saved are the choices you make in the settings.</string>
+    <string name="privacy_policy">Privacy policy</string>
+</resources>
