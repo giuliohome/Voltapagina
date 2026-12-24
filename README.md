@@ -36,7 +36,6 @@ comes with both. The versions are in `gradle/libs.versions.toml`.
 ```powershell
 .\gradlew.bat :app:testDebugUnitTest   # no phone needed
 .\gradlew.bat :app:installDebug
-.\gradlew.bat :app:assembleTrial       # like the real one, but signed with the debug key: it installs next to it
 ```
 
 For Google Play, *Build > Generate Signed App Bundle / APK* in Android Studio: the key is not in the repository. Texts,
