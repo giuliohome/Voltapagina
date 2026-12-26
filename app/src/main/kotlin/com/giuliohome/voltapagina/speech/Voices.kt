@@ -5,6 +5,18 @@ import android.speech.tts.Voice as AndroidVoice
 import java.util.Locale
 import java.util.MissingResourceException
 
+/** Il motore vocale di Google, che c'è su quasi tutti i telefoni. */
+internal const val GOOGLE_ENGINE = "com.google.android.tts"
+
+/**
+ * Di quale motore sono le voci [all]. [claimed] è quello che dice Android, e non è sempre vero: Samsung tiene il suo per sé, e
+ * alle altre app dà quello di Google senza dirlo.
+ */
+internal fun engineOf(all: Set<AndroidVoice>, claimed: String?): String? = if (all.any { it.isAlias }) GOOGLE_ENGINE else claimed
+
+/** Il motore di Google elenca anche, per ogni lingua, un nome che vuol dire «quella scelta in Android»: è un doppione. */
+private val AndroidVoice.isAlias: Boolean get() = name.endsWith("-language")
+
 /**
  * Le voci che sono già sul telefono e parlano senza internet: con le altre il testo del libro uscirebbe dal telefono. Per
  * ogni lingua la prima è la migliore. [chosen] è il nome di quella scelta in Android.
@@ -12,8 +24,7 @@ import java.util.MissingResourceException
 internal fun usableVoices(all: Set<AndroidVoice>, chosen: String?, home: Locale): Map<Voice, AndroidVoice> {
     val offline = all.filter { !it.isNetworkConnectionRequired && KEY_FEATURE_NOT_INSTALLED !in it.features.orEmpty() }
     return offline.groupBy { languageOf(it.locale) }.flatMap { (language, voices) ->
-        // Il motore di Google elenca anche un nome che vuol dire «quella scelta in Android»: è un doppione.
-        val real = voices.filterNot { it.name.endsWith("-language") }.ifEmpty { voices }
+        val real = voices.filterNot { it.isAlias }.ifEmpty { voices }
         real.sortedWith(compareBy({ it.name != chosen }, { it.locale.country != home.countryFor(language) }, { -it.quality }, { it.name }))
             .map { Voice(it.name, language) to it }
     }.toMap()

@@ -55,6 +55,7 @@ class BookViewModel(private val app: VoltapaginaApp, private val saved: SavedSta
     val leaves = reader.leaves
     val narration = narrator.narration
     val voices = narrator.voices
+    val engineName get() = narrator.engineName
 
     /** Null finché non sono state lette. */
     val settings = store.settings

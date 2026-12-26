@@ -100,6 +100,9 @@ so even from an app that has no permission to use the internet.
 ### What Android does with the voice
 
 - **Only voices that speak offline are used.** The others would send the text of the book to a server.
+- **The engine is not always the one Android names.** Since One UI 7 Samsung keeps its own for itself and gives other apps
+  Google's, but the settings, and on some phones `TextToSpeech.getDefaultEngine()` too, still say Samsung's. A missing voice
+  has to be downloaded for the engine the app was given: `engineOf` tells which one it is from its voices.
 - **The speech engine can shut down while it is speaking, and it tells no one.** `Narrator` checks every now and then, and
   if needed it opens another one and goes on from the word it had reached.
 - **The headphone buttons go to the last app that played a sound**, but the voice is played by its engine, which is another

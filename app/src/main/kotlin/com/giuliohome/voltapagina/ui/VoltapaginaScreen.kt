@@ -98,7 +98,7 @@ fun VoltapaginaScreen(viewModel: BookViewModel) {
             viewModel::readFrom,
             viewModel::skipPage,
             switchText = { viewModel.change { copy(showsText = !showsText) } },
-            installVoice = context::installVoice,
+            installVoice = { context.installVoice(viewModel.engineName) },
         )
     }
     val gaze by viewModel.gaze.collectAsStateWithLifecycle()
@@ -163,7 +163,7 @@ private fun SettingsPanel(viewModel: BookViewModel, settings: Settings) {
         SettingsActions(
             viewModel::change,
             viewModel::tryVoice,
-            context::installVoice,
+            installVoice = { context.installVoice(viewModel.engineName) },
             chooseLanguage = { sheet = Sheet.LANGUAGE },
             openPrivacy = { sheet = Sheet.PRIVACY },
             openAbout = { sheet = Sheet.ABOUT },

@@ -17,8 +17,8 @@ android {
         applicationId = "com.giuliohome.voltapagina"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.0.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk {
             // Senza x86 a 32 bit: non c'è più un telefono che lo usi.
@@ -37,7 +37,7 @@ android {
             initWith(getByName("release"))
             matchingFallbacks += "release"
             applicationIdSuffix = ".prova"
-            versionNameSuffix = "-prova3"
+            versionNameSuffix = "-prova4"
             signingConfig = signingConfigs.getByName("debug")
         }
     }

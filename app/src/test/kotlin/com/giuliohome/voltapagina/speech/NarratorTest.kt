@@ -25,6 +25,9 @@ class NarratorTest {
     /** Quelle del prossimo motore che si apre. Per l'italiano la migliore è Chiara. */
     private var voices = listOf(Voice("emma", "en"), Voice("chiara", "it"), Voice("marco", "it"), Voice("luca", "it"))
 
+    /** Il nome del prossimo motore che si apre. */
+    private var name = "google"
+
     /** Quanto ci mette ad aprirsi, in millisecondi. */
     private var slowness = 0L
 
@@ -33,7 +36,7 @@ class NarratorTest {
 
     private fun TestScope.narrator() = Narrator(backgroundScope, floor) { listener ->
         delay(slowness)
-        FakeEngine(voices, listener).also { engines += it }
+        FakeEngine(voices, listener, name).also { engines += it }
     }
 
     /** Arriva una pagina. La prima è la numero 1. */
@@ -551,6 +554,23 @@ class NarratorTest {
 
         assertEquals(1, tries)
         assertEquals(Pace.MUTE, narrator.pace)
+    }
+
+    @Test
+    fun `sa quale motore ha aperto, anche dopo che si è chiuso`() = runTest {
+        val narrator = narrator()
+        narrator.wake()
+        runCurrent()
+        assertEquals("google", narrator.engineName)
+
+        advanceTimeBy(200_000)
+        assertTrue(engine.isClosed)
+        assertEquals("google", narrator.engineName)
+
+        name = "rhvoice"
+        narrator.wake()
+        runCurrent()
+        assertEquals("Nelle impostazioni di Android l'hanno cambiato", "rhvoice", narrator.engineName)
     }
 
     // ── I consigli e le prove della voce ──

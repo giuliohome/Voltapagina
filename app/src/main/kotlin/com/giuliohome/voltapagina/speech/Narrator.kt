@@ -65,6 +65,11 @@ class Narrator(
     /** Le voci che si possono usare. Null finché il motore non ha risposto. */
     val voices: StateFlow<List<Voice>?> = known.asStateFlow()
 
+    /** L'ultimo motore che si è aperto: una voce che manca va scaricata lì. Null se sul telefono non ce n'è uno che risponda. */
+    @Volatile
+    var engineName: String? = null
+        private set
+
     private class Reel(val id: Int, val phrase: Phrase)
 
     private class Aside(val id: String, val text: String, val language: String)
@@ -297,6 +302,7 @@ class Narrator(
             val opened = openEngine(ears)
             opening = null
             engine = opened
+            engineName = opened?.name
             known.value = opened?.voices.orEmpty()
             quiet()
             // Se un motore non c'è, insistere non serve: lo cerca di nuovo [wake].

@@ -1,7 +1,11 @@
 package com.giuliohome.voltapagina.speech
 
 /** Un motore che non fa rumore: tiene la coda, e parla quando glielo dice la prova. */
-internal class FakeEngine(override val voices: List<Voice>, private val listener: EngineListener) : Engine {
+internal class FakeEngine(
+    override val voices: List<Voice>,
+    private val listener: EngineListener,
+    override val name: String? = null,
+) : Engine {
 
     /** Un ordine in coda. [text] è null se è un silenzio. */
     class Order(val id: String, val text: String?, val voice: Voice?, val rate: Float, val pitch: Float)

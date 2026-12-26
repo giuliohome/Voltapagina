@@ -4,7 +4,6 @@ import android.Manifest
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
-import android.content.pm.PackageManager.MATCH_SYSTEM_ONLY
 import android.content.pm.PackageManager.PERMISSION_GRANTED
 import android.hardware.display.DisplayManager
 import android.provider.Settings
@@ -24,6 +23,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.core.net.toUri
 import androidx.core.view.WindowCompat
 import com.giuliohome.voltapagina.R
+import com.giuliohome.voltapagina.speech.GOOGLE_ENGINE
 import java.util.Locale
 import kotlinx.coroutines.delay
 
@@ -44,14 +44,15 @@ private fun Context.openFirst(vararg intents: Intent) {
 
 fun Context.openLink(address: String) = openFirst(Intent(Intent.ACTION_VIEW, address.toUri()))
 
-/** Dove si scaricano le voci del motore che usa l'app. Se non ha una pagina sua, quella di Android. */
-fun Context.installVoice() =
-    openFirst(Intent(TextToSpeech.Engine.ACTION_INSTALL_TTS_DATA).setPackage(speechEngine), Intent("com.android.settings.TTS_SETTINGS"))
-
-/** Quello scelto in Android. Se nessuno ha mai scelto, il primo di quelli già sul telefono: fa così anche [TextToSpeech]. */
-private val Context.speechEngine: String?
-    get() = Settings.Secure.getString(contentResolver, Settings.Secure.TTS_DEFAULT_SYNTH)
-        ?: packageManager.queryIntentServices(Intent(TextToSpeech.Engine.INTENT_ACTION_TTS_SERVICE), MATCH_SYSTEM_ONLY).firstOrNull()?.serviceInfo?.packageName
+/**
+ * Dove si scaricano le voci di [engine], il motore che usa l'app. Se non ne ha nessuno, dove si prende quello di Google. Se
+ * quella pagina non c'è, le impostazioni di Android.
+ */
+fun Context.installVoice(engine: String?) = openFirst(
+    if (engine == null) Intent(Intent.ACTION_VIEW, "market://details?id=$GOOGLE_ENGINE".toUri())
+    else Intent(TextToSpeech.Engine.ACTION_INSTALL_TTS_DATA).setPackage(engine),
+    Intent("com.android.settings.TTS_SETTINGS"),
+)
 
 /** La pagina di questa app nelle impostazioni di Android: lì si ridà un permesso negato. */
 fun Context.openOwnSettings() = openFirst(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, "package:$packageName".toUri()))

@@ -10,13 +10,19 @@ import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.withTimeoutOrNull
 
 /**
- * Il motore vocale scelto nelle impostazioni di Android. Usa solo voci che parlano senza internet: con le altre il testo
- * del libro uscirebbe dal telefono.
+ * Il motore vocale che dà Android: di solito quello scelto nelle impostazioni. Usa solo voci che parlano senza internet: con
+ * le altre il testo del libro uscirebbe dal telefono.
  */
-class PhoneEngine private constructor(private val tts: TextToSpeech, home: Locale, listener: EngineListener) : Engine {
+class PhoneEngine private constructor(
+    private val tts: TextToSpeech,
+    all: Set<AndroidVoice>,
+    home: Locale,
+    listener: EngineListener,
+) : Engine {
 
-    // Le voci sono null se il motore si è appena chiuso.
-    private val usable: Map<Voice, AndroidVoice> = usableVoices(tts.voices.orEmpty(), tts.defaultVoice?.name, home)
+    override val name: String? = engineOf(all, tts.defaultEngine)
+
+    private val usable: Map<Voice, AndroidVoice> = usableVoices(all, tts.defaultVoice?.name, home)
 
     override val voices: List<Voice> = usable.keys.toList()
 
@@ -73,7 +79,8 @@ class PhoneEngine private constructor(private val tts: TextToSpeech, home: Local
             } finally {
                 if (!isOpen) tts.shutdown()
             }
-            return if (isOpen) PhoneEngine(tts, context.resources.configuration.locales[0], listener) else null
+            // Le voci sono null se il motore si è appena chiuso.
+            return if (isOpen) PhoneEngine(tts, tts.voices.orEmpty(), context.resources.configuration.locales[0], listener) else null
         }
 
         private const val PATIENCE = 10_000L

@@ -10,6 +10,9 @@ data class Voice(
 
 /** Un motore vocale aperto, ridotto a quello che serve a [Narrator]. */
 interface Engine {
+    /** L'app che lo contiene, come «com.google.android.tts». */
+    val name: String?
+
     /** Per ogni lingua prima la migliore. Vuota se sul telefono non ce n'è nessuna. */
     val voices: List<Voice>
 

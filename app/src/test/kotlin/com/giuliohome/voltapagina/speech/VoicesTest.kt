@@ -16,6 +16,14 @@ class VoicesTest {
         assertEquals(listOf("telefono"), usableVoices(all, chosen = "rete", Locale.ITALY).keys.map { it.name })
     }
 
+    @Test
+    fun `riconosce il motore di Google dalle voci, anche se Android dice che è quello di Samsung`() {
+        val google = setOf(FakeVoice("es-ES-language", KEY_FEATURE_NOT_INSTALLED), FakeVoice("es-es-x-eea-local", KEY_FEATURE_NOT_INSTALLED))
+        assertEquals(GOOGLE_ENGINE, engineOf(google, claimed = "com.samsung.SMT"))
+        // Fino ad Android 14 il motore di Samsung lo possono usare tutti.
+        assertEquals("com.samsung.SMT", engineOf(setOf(FakeVoice("es-ES-SMTf00")), claimed = "com.samsung.SMT"))
+    }
+
     /** Sul PC le classi di Android sono vuote: le risposte le dà questa. */
     private class FakeVoice(private val called: String, private vararg val extras: String, private val needsNetwork: Boolean = false) :
         AndroidVoice(called, Locale.ITALY, QUALITY_HIGH, LATENCY_NORMAL, needsNetwork, extras.toSet()) {
